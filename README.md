@@ -1,2 +1,5 @@
-# nhsbuntu-redhat-bristol-2017.06.13
-reveal.js slides for NHSbuntu presentation at the Red Hat Open Source in the Public Sector Event, 13th June 2017
+# NHoS: an operating system for the NHS
+
+The deck has moved to [slides.marcusbaw.com](https://slides.marcusbaw.com/2017-nhos-redhat-leeds/). See its [talk page](https://marcusbaw.com/presentations/2017/nhos-redhat-leeds/).
+
+[Current source](https://github.com/pacharanero/presentations/tree/live/2017-nhos-redhat-leeds).
